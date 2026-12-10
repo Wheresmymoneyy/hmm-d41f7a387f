@@ -11,13 +11,13 @@
       "ventaFuerte": 3
     },
     "objetivo": {
-      "promedio": 344.29,
-      "bajo": 261,
+      "promedio": 349.41,
+      "bajo": 250,
       "alto": 425
     },
     "fuente": "Stock Analysis (datos de S&P Global)",
     "url": "https://stockanalysis.com/stocks/aapl/forecast/",
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-08"
   },
   "MSFT": {
     "consenso": "Compra fuerte",
@@ -30,89 +30,89 @@
       "ventaFuerte": 0
     },
     "objetivo": {
-      "promedio": 622.02,
+      "promedio": 636.55,
       "bajo": 440,
-      "alto": 750
+      "alto": 870
     },
     "fuente": "Stock Analysis (datos de S&P Global)",
     "url": "https://stockanalysis.com/stocks/msft/forecast/",
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-09"
   },
   "AMZN": {
     "consenso": "Compra fuerte",
-    "analistas": 62,
+    "analistas": 63,
     "conteo": {
-      "compraFuerte": 45,
+      "compraFuerte": 46,
       "compra": 14,
       "mantener": 3,
       "venta": 0,
       "ventaFuerte": 0
     },
     "objetivo": {
-      "promedio": 326.81,
+      "promedio": 326.65,
       "bajo": 230,
-      "alto": 400
+      "alto": 405
     },
     "fuente": "Stock Analysis (datos de S&P Global)",
     "url": "https://stockanalysis.com/stocks/amzn/forecast/",
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-07"
   },
   "NVDA": {
     "consenso": "Compra",
-    "analistas": 63,
+    "analistas": 65,
     "conteo": {
-      "compraFuerte": 39,
-      "compra": 10,
+      "compraFuerte": 40,
+      "compra": 11,
       "mantener": 12,
       "venta": 0,
       "ventaFuerte": 2
     },
     "objetivo": {
-      "promedio": 241.42,
+      "promedio": 235.63,
       "bajo": 130,
-      "alto": 425
+      "alto": 369
     },
     "fuente": "Stock Analysis (datos de S&P Global)",
     "url": "https://stockanalysis.com/stocks/nvda/forecast/",
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-09"
   },
   "GOOGL": {
     "consenso": "Compra fuerte",
-    "analistas": 59,
+    "analistas": 60,
     "conteo": {
       "compraFuerte": 42,
       "compra": 11,
-      "mantener": 6,
+      "mantener": 7,
       "venta": 0,
       "ventaFuerte": 0
     },
     "objetivo": {
-      "promedio": 402.14,
+      "promedio": 392.67,
       "bajo": 300,
-      "alto": 490
+      "alto": 500
     },
     "fuente": "Stock Analysis (datos de S&P Global)",
     "url": "https://stockanalysis.com/stocks/googl/forecast/",
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-09"
   },
   "META": {
     "consenso": "Compra fuerte",
-    "analistas": 62,
+    "analistas": 63,
     "conteo": {
-      "compraFuerte": 45,
+      "compraFuerte": 46,
       "compra": 11,
       "mantener": 5,
       "venta": 0,
       "ventaFuerte": 1
     },
     "objetivo": {
-      "promedio": 847.05,
-      "bajo": 580,
-      "alto": 1000
+      "promedio": 842.92,
+      "bajo": 685,
+      "alto": 1050
     },
     "fuente": "Stock Analysis (datos de S&P Global)",
     "url": "https://stockanalysis.com/stocks/meta/forecast/",
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-08"
   },
   "AVGO": {
     "consenso": "Compra fuerte",
@@ -125,32 +125,32 @@
       "ventaFuerte": 0
     },
     "objetivo": {
-      "promedio": 502,
-      "bajo": 398,
-      "alto": 630
+      "promedio": 516.62,
+      "bajo": 398.47,
+      "alto": 660
     },
     "fuente": "Stock Analysis (datos de S&P Global)",
     "url": "https://stockanalysis.com/stocks/avgo/forecast/",
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-07"
   },
   "TSLA": {
     "consenso": "Compra",
-    "analistas": 45,
+    "analistas": 46,
     "conteo": {
-      "compraFuerte": 16,
-      "compra": 6,
-      "mantener": 22,
-      "venta": 0,
+      "compraFuerte": 15,
+      "compra": 5,
+      "mantener": 23,
+      "venta": 2,
       "ventaFuerte": 1
     },
     "objetivo": {
-      "promedio": 418.75,
-      "bajo": 24.86,
-      "alto": 550
+      "promedio": 409.74,
+      "bajo": 128.11,
+      "alto": 600
     },
     "fuente": "Stock Analysis (datos de S&P Global)",
     "url": "https://stockanalysis.com/stocks/tsla/forecast/",
-    "fecha": "2026-12-01"
+    "fecha": "2026-12-09"
   },
   "MU": {
     "consenso": "Compra fuerte",
@@ -163,13 +163,13 @@
       "ventaFuerte": 0
     },
     "objetivo": {
-      "promedio": 1518.23,
-      "bajo": 330,
+      "promedio": 1450.58,
+      "bajo": 361,
       "alto": 3000
     },
     "fuente": "Stock Analysis (datos de S&P Global)",
     "url": "https://stockanalysis.com/stocks/mu/forecast/",
-    "fecha": "2026-11-30"
+    "fecha": "2026-12-08"
   },
   "GMEXICOB.MX": {
     "consenso": "Compra",
@@ -202,14 +202,14 @@
       "ventaFuerte": 0
     },
     "objetivo": {
-      "promedio": 231.93,
+      "promedio": 232.06,
       "bajo": 200,
       "alto": 261
     },
     "fuente": "Stock Analysis (datos de S&P Global)",
     "url": "https://stockanalysis.com/quote/bmv/GFNORTE.O/forecast/",
     "fecha": "2026-12-02",
-    "aviso": "Recomendaciones de Stock Analysis (datos de S&P Global) al 2 dic 2026. El precio objetivo es en pesos, consultado el 25 nov 2026; la página ya no lo muestra."
+    "aviso": "Recomendaciones de Stock Analysis (datos de S&P Global) al 2 dic 2026. El precio objetivo es en pesos, consultado el 9 dic 2026."
   },
   "AMXB.MX": {
     "consenso": "Compra",
@@ -224,7 +224,7 @@
     "fuente": "Stock Analysis (datos de S&P Global), sobre el ADR que cotiza en Nueva York",
     "url": "https://stockanalysis.com/stocks/amx/forecast/",
     "fecha": "2026-12-02",
-    "aviso": "Es la misma empresa; los analistas la califican a través de su ADR (AMX). Su precio objetivo está en dólares por ADR (promedio US$27.10 contra US$24.58 de cierre del 1 dic 2026), así que no se compara directo con el precio en pesos."
+    "aviso": "Es la misma empresa; los analistas la califican a través de su ADR (AMX). Su precio objetivo está en dólares por ADR (promedio US$29.50 contra US$25.43 de cierre del 9 dic 2026), así que no se compara directo con el precio en pesos."
   },
   "FEMSAUBD.MX": {
     "consenso": "Compra",
@@ -238,8 +238,8 @@
     },
     "fuente": "Stock Analysis (datos de S&P Global), sobre el ADR que cotiza en Nueva York",
     "url": "https://stockanalysis.com/stocks/fmx/forecast/",
-    "fecha": "2026-11-27",
-    "aviso": "Calificación a través de su ADR (FMX). Precio objetivo en dólares por ADR: promedio US$143.00 contra US$126.15 de cierre del 1 dic 2026."
+    "fecha": "2026-12-03",
+    "aviso": "Calificación a través de su ADR (FMX). Precio objetivo en dólares por ADR: promedio US$137.20 contra US$125.99 de cierre del 9 dic 2026."
   },
   "CEMEXCPO.MX": {
     "consenso": "Compra",
@@ -253,8 +253,8 @@
     },
     "fuente": "Stock Analysis (datos de S&P Global), sobre el ADR que cotiza en Nueva York",
     "url": "https://stockanalysis.com/stocks/cx/forecast/",
-    "fecha": "2026-12-02",
-    "aviso": "Calificación a través de su ADR (CX). Precio objetivo en dólares por ADR: promedio US$14.24 contra US$10.39 de cierre del 1 dic 2026."
+    "fecha": "2026-12-03",
+    "aviso": "Calificación a través de su ADR (CX). Precio objetivo en dólares por ADR: promedio US$14.69 contra US$10.01 de cierre del 9 dic 2026."
   },
   "WALMEX.MX": {
     "consenso": "Neutral",
@@ -273,8 +273,8 @@
     },
     "fuente": "Stock Analysis (datos de S&P Global)",
     "url": "https://stockanalysis.com/quote/bmv/WALMEX/forecast/",
-    "fecha": "2026-11-25",
-    "aviso": "Investing.com no se pudo consultar el 25 nov 2026; se usó Stock Analysis (datos de S&P Global), consultado el 25 nov 2026 (la página no indica la fecha de las recomendaciones). El precio objetivo es en pesos."
+    "fecha": "2026-12-09",
+    "aviso": "Investing.com no se pudo consultar el 9 dic 2026; se usó Stock Analysis (datos de S&P Global), con recomendaciones al 9 dic 2026. El precio objetivo es en pesos."
   },
   "TM": {
     "consenso": "Compra",
@@ -287,14 +287,14 @@
       "ventaFuerte": 0
     },
     "objetivo": {
-      "promedio": 230,
+      "promedio": 238.08,
       "bajo": 230,
-      "alto": 230
+      "alto": 253
     },
     "fuente": "Stock Analysis (datos de S&P Global), sobre el ADR que cotiza en Nueva York",
     "url": "https://stockanalysis.com/stocks/tm/forecast/",
     "fecha": "2026-11-12",
-    "aviso": "Solo 4 analistas: se cuentan quienes siguen su ADR en Nueva York, no los analistas de Japón. Precio objetivo en dólares por ADR, de un solo analista, con datos al 12 nov 2026."
+    "aviso": "Solo 4 analistas: se cuentan quienes siguen su ADR en Nueva York, no los analistas de Japón. Precio objetivo en dólares por ADR, de 4 analistas, consultado el 9 dic 2026 (las recomendaciones son del 12 nov 2026)."
   },
   "SONY": {
     "consenso": "Compra",
@@ -307,52 +307,52 @@
       "ventaFuerte": 0
     },
     "objetivo": {
-      "promedio": 27.02,
-      "bajo": 22,
-      "alto": 32.04
+      "promedio": 31.75,
+      "bajo": 26,
+      "alto": 34
     },
     "fuente": "Stock Analysis (datos de S&P Global), sobre el ADR que cotiza en Nueva York",
     "url": "https://stockanalysis.com/stocks/sony/forecast/",
     "fecha": "2026-11-13",
-    "aviso": "Solo 4 analistas: se cuentan quienes siguen su ADR en Nueva York, no los analistas de Japón. El precio objetivo es en dólares por ADR, de 2 analistas, con datos al 7 nov 2026."
+    "aviso": "Solo 4 analistas: se cuentan quienes siguen su ADR en Nueva York, no los analistas de Japón. El precio objetivo es en dólares por ADR, de 4 analistas, consultado el 9 dic 2026 (las recomendaciones son del 13 nov 2026)."
   },
   "ORCL": {
-    "consenso": "Compra",
-    "analistas": 42,
+    "consenso": "Compra fuerte",
+    "analistas": 43,
     "conteo": {
-      "compraFuerte": 29,
+      "compraFuerte": 30,
       "compra": 7,
       "mantener": 5,
       "venta": 0,
       "ventaFuerte": 1
     },
     "objetivo": {
-      "promedio": 239.31,
-      "bajo": 110,
+      "promedio": 227.5,
+      "bajo": 100,
       "alto": 400
     },
     "fuente": "Stock Analysis (datos de S&P Global)",
     "url": "https://stockanalysis.com/stocks/orcl/forecast/",
-    "fecha": "2026-11-23"
+    "fecha": "2026-12-09"
   },
   "UBER": {
     "consenso": "Compra",
-    "analistas": 50,
+    "analistas": 51,
     "conteo": {
       "compraFuerte": 32,
       "compra": 9,
       "mantener": 8,
       "venta": 0,
-      "ventaFuerte": 1
+      "ventaFuerte": 2
     },
     "objetivo": {
-      "promedio": 102.73,
-      "bajo": 70,
+      "promedio": 96.97,
+      "bajo": 46,
       "alto": 150
     },
     "fuente": "Stock Analysis (datos de S&P Global)",
     "url": "https://stockanalysis.com/stocks/uber/forecast/",
-    "fecha": "2026-12-02"
+    "fecha": "2026-12-09"
   },
   "CETES": {
     "fuente": "Banxico, Encuesta sobre las Expectativas de los Especialistas en Economía del Sector Privado (noviembre 2026), promedios",
@@ -364,12 +364,12 @@
     "dolarFin2026": 18.94,
     "plazos": {
       "28": 6.2,
-      "91": 6.48,
-      "182": 6.65,
+      "91": 6.45,
+      "182": 6.67,
       "364": 6.88
     },
-    "plazosFuente": "Subasta del 1 dic 2026 (Banxico SIE, liquidación 3 dic); el de 182 días fue a 175 días. El de 364 días no se subastó esa semana: es de la subasta del 24 nov 2026 (reapertura a 350 días)",
+    "plazosFuente": "Subasta del 8 dic 2026 (Banxico SIE, liquidación 10 dic)",
     "plazosUrl": "https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?sector=22&accion=consultarCuadro&idCuadro=CF107&locale=es",
-    "plazosFecha": "2026-12-01"
+    "plazosFecha": "2026-12-08"
   }
 }
